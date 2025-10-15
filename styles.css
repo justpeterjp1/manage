@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+:root {
+    --lightGrayishWhite: #ccc;
+    --Orange: #F05507;
+    --lightOrange: #C6851C;
+    --dark: #3c3c3c;
+
+}
+
+#header > img {
+    
+}

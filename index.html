@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Landing Page</title>
+
+  <!-- Tailwind CSS v4 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Font Awesome v6.4 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-pVnb7QhQlUN5WgPZqjP6pJ+9phGJb3qJ+k6swMTh8T8wFAI+vBO+r1wskvC/VsAd0RDo1P1zCVr6hEo3p4l1wQ=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header/Navbar -->
+  <header class="flex justify-between items-center p-6 max-w-6xl mx-auto relative">
+    <!-- Logo -->
+    <img src="images/manage-logo.png" alt="Manage logo" class="h-12 w-48">
+
+    <!-- Hamburger Icon (Mobile) -->
+    <button id="menu-toggle" class="md:hidden text-2xl">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Navbar Links -->
+    <nav id="nav-menu" class="hidden md:flex space-x-6 text-sm absolute md:static top-20 left-0 w-full md:w-auto bg-white md:bg-transparent shadow md:shadow-none md:flex-row flex-col text-center md:text-left">
+      <a href="#" class="py-2 px-4 hover:bg-orange-50">Pricing</a>
+      <a href="#" class="py-2 px-4 hover:bg-orange-50">Product</a>
+      <a href="#" class="py-2 px-4 hover:bg-orange-50">About Us</a>
+      <a href="#" class="py-2 px-4 hover:bg-orange-50">Careers</a>
+      <a href="#" class="py-2 px-4 hover:bg-orange-50">Community</a>
+    </nav>
+
+    <button class="hidden md:block bg-orange-500 text-white px-6 py-2 rounded-full hover:opacity-80">
+      Get Started
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="grid md:grid-cols-2 items-center px-6 py-12 max-w-6xl mx-auto">
+    <div class="space-y-6">
+      <h1 class="text-4xl md:text-5xl font-bold">
+        Bring everyone together to build better products.
+      </h1>
+      <p class="text-gray-600">
+        Manage makes it simple for software teams to plan day-to-day tasks while keeping the larger team goals in view.
+      </p>
+      <button class="bg-orange-500 text-white px-6 py-2 rounded-full hover:opacity-80">
+        Get Started
+      </button>
+    </div>
+    <img src="images/manage-img.png" alt="Hero" class="mt-10 md:mt-0" />
+  </section>
+
+  <!-- Features Section -->
+  <section class="flex flex-col md:flex-row items-start justify-between px-6 py-12 max-w-5xl mx-auto">
+    <div class="md:w-1/2 mb-8 md:mb-0">
+      <h2 class="text-3xl md:text-4xl font-bold mb-5">What's different about Manage?</h2>
+      <p class="text-gray-600">
+        Manage provides all the functionality your team needs, without the complexity.
+        Our software is tailor-made for modern digital product teams.
+      </p>
+    </div>
+
+    <div class="md:w-1/2 space-y-8">
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="bg-orange-500 text-white font-bold rounded-full w-12 text-center py-1">01</span>
+          <h3 class="font-bold text-lg">Track company-wide progress</h3>
+        </div>
+        <p class="text-gray-600 mt-2">
+          See how your day-to-day tasks fit into the wider vision.
+        </p>
+      </div>
+
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="bg-orange-500 text-white font-bold rounded-full w-12 text-center py-1">02</span>
+          <h3 class="font-bold text-lg">Advanced built-in reports</h3>
+        </div>
+        <p class="text-gray-600 mt-2">
+          Set internal delivery estimates and track progress toward company goals.
+        </p>
+      </div>
+
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="bg-orange-500 text-white font-bold rounded-full w-12 text-center py-1">03</span>
+          <h3 class="font-bold text-lg">Everything you need in one place</h3>
+        </div>
+        <p class="text-gray-600 mt-2">
+          Stop jumping from service to service. Manage offers an all-in-one solution.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="flex flex-col md:flex-row gap-8 px-6 py-12 max-w-6xl mx-auto">
+    <div class="flex-1 bg-gray-200 p-6 text-center rounded-lg shadow-sm">
+      <img src="images/manage-img.png" alt="Ali Bravo" class="w-24 h-24 mx-auto rounded-full -mt-12">
+      <h3 class="mt-4 font-bold text-xl">Ali Bravo</h3>
+      <p class="text-gray-600 mt-2">"We have been able to streamline our processes and improve collaboration."</p>
+    </div>
+
+    <div class="flex-1 bg-gray-200 p-6 text-center rounded-lg shadow-sm">
+      <img src="images/manage-img.png" alt="Ali Bravo" class="w-24 h-24 mx-auto rounded-full -mt-12">
+      <h3 class="mt-4 font-bold text-xl">Ali Bravo</h3>
+      <p class="text-gray-600 mt-2">"Manage helps us focus on what matters most to our team’s success."</p>
+    </div>
+
+    <div class="flex-1 bg-gray-200 p-6 text-center rounded-lg shadow-sm">
+      <img src="images/manage-img.png" alt="Ali Bravo" class="w-24 h-24 mx-auto rounded-full -mt-12">
+      <h3 class="mt-4 font-bold text-xl">Ali Bravo</h3>
+      <p class="text-gray-600 mt-2">"It has simplified how we organize projects across departments."</p>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-orange-500 text-white text-center py-16">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+      Simplify how your team works today
+    </h2>
+    <button class="bg-white text-orange-500 font-semibold px-6 py-2 rounded-full hover:bg-orange-100">
+      Get Started
+    </button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-10 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+      <!-- Newsletter -->
+      <div>
+        <h3 class="text-white font-semibold mb-4">Join our newsletter</h3>
+        <div class="flex items-center">
+          <input type="email" placeholder="Your email" class="w-full px-3 py-2 rounded-l bg-gray-800 text-white outline-none" />
+          <button class="bg-orange-500 px-4 py-2 rounded-r text-white hover:bg-orange-600">Join</button>
+        </div>
+        <div class="flex space-x-4 mt-4 text-lg">
+          <i class="fab fa-facebook hover:text-white"></i>
+          <i class="fab fa-twitter hover:text-white"></i>
+          <i class="fab fa-instagram hover:text-white"></i>
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div class="grid grid-cols-2 gap-4">
+        <div class="space-y-2">
+          <a href="#" class="block hover:text-white">Home</a>
+          <a href="#" class="block hover:text-white">Pricing</a>
+          <a href="#" class="block hover:text-white">Products</a>
+        </div>
+        <div class="space-y-2">
+          <a href="#" class="block hover:text-white">About</a>
+          <a href="#" class="block hover:text-white">Careers</a>
+          <a href="#" class="block hover:text-white">Community</a>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center md:text-right text-sm flex flex-col justify-between">
+        <img src="images/manage-logo.png" alt="Logo" class="mx-auto md:mx-0 w-32 mb-4">
+        <p>© 2025 Manage. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
